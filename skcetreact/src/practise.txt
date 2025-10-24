@@ -1,0 +1,68 @@
+import UserTable from "./components/UserTable";
+
+function App() {
+  const users = [ 
+    { name: "Alice Johnson", email: "alice@example.com", phone: "123-456-7890", status: "active" },
+
+    { name: "Bob Smith", email: "bob@example.com", phone: "234-567-8901", status: "inactive" },
+
+    { name: "Charlie Brown", email: "charlie@example.com", phone: "345-678-9012", status: "active" },
+ 
+    { name: "Dana White", email: "dana@example.com", phone: "456-789-0123", status: "inactive" }
+
+    ];
+  return (
+    <div className="App">
+      <UserTable users={users}/>
+    </div>
+  );
+}
+// -----------------------------------------------------------------------------------
+export default App;
+
+import React from 'react'
+
+function UserTable({users}) {
+  const activeUsers = users.filter((users) => users.status === "active");
+  const inactiveUsers = users.filter((users) => users.status === "inactive");
+  return (
+    <div>
+      <h1>Active Users</h1>
+      <table>
+        <th>
+          <td>Name</td>
+          <td>Email</td>
+          <td>Phone</td>
+        </th>
+        {activeUsers.map((itm,index,arr)=>{
+            // if(itm.status === "active"){
+              return <tr>
+                <td>{itm.name}</td>
+                <td>{itm.email}</td>
+                <td>{itm.phone}</td>
+              </tr>
+            
+        })}
+      </table>
+      <h1>Inactive Users</h1>
+      <table>
+        <th>
+          <td>Name</td>
+          <td>Email</td>
+          <td>Phone</td>
+        </th>
+        {inactiveUsers.map((itm,index,arr)=>{
+            // if(itm.status === "inactive"){
+              return <tr>
+                <td>{itm.name}</td>
+                <td>{itm.email}</td>
+                <td>{itm.phone}</td>
+              </tr>
+            
+        })}
+      </table>
+    </div>
+  )
+}
+
+export default UserTable

@@ -1,0 +1,148 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.user{
+  border: 2px solid black;
+  margin-top: 20px;
+   margin-left: 40%;
+  
+  width: 300px;
+  background-color: hsl(193, 95%, 68%);
+  text-align: center;
+  border-radius: 10px;
+  box-shadow: 5px 8px 5px grey;
+}
+.user:hover{
+  background-color:antiquewhite ;
+}
+/* h1{
+  text-align: center;
+  color: blue;
+  text-shadow: #173f8f;
+} */
+  /* img{
+    margin-left: 20%;
+    margin-top: 10%;
+    
+  } */
+/* button{
+  margin-bottom: 10px;
+  padding: 10px;
+  border-radius: 5px;
+  background-color: blue;
+  color: white;
+  font-weight: bold;
+  box-shadow: 3px 3px 3px grey;
+  
+}
+style{
+  text-align: center;
+  width: 40%;
+  height: 50%;
+}
+h2{
+  color:rgb(104, 69, 25);
+} */
+
+
+
+/* .form{
+   border: 2px solid black;
+  margin-top: 15px;
+   margin-left: 40%;
+  
+  width: 380px;
+  height:50px;
+  background-color: hsl(73, 91%, 68%);
+  text-align: center;
+  border-radius: 10px;
+  box-shadow: 3px 5px 2px grey;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  padding-top: 10px;
+  padding-bottom: 5px;
+} */
+/* #fullname{
+  margin-top: 15px;
+  background-color: antiquewhite;
+  font-style: italic;
+} */
+/* button{
+  margin-top: 30px;
+  background-color: #61dafb;
+  font-family: 'Times New Roman', Times, serif;
+  padding-left: 10px;
+  padding-right: 10px;
+}*/
+
+.login{
+  background-color: rgb(30, 72, 110);
+  width: 300px;
+  height: 40%;
+  padding-bottom: 20px;
+  /* padding-top: ; */
+
+}
+input{
+    padding-left: 5px;
+  
+}
+#email{
+  margin-left: 20px;
+}
+#password{
+  margin-left: 25px;
+}
+#age{
+  margin-left: 30px;
+}
+label{
+  text-align: left;
+}
+button{
+  margin-top: 10px;
+  background-color: aquamarine  ;
+  font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+button:hover{
+  background-color:rgb(12, 233, 159);
+  border: 2px#282c34;
+  border-radius: 10px;
+  box-shadow: 10px 10px 20px solid rgb(205, 48, 48);
+
+}
